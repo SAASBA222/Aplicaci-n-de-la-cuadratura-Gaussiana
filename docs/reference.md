@@ -1,0 +1,1 @@
+::: Método de cuadratura Gaussiana.cuadrature
